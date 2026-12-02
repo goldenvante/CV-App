@@ -13,7 +13,7 @@ import Volunteering from "./components/Volunteering";
 import CVPreview from "./components/CVPreview";
 import DownloadPDF from "./components/DownloadPDF";
 
-import "./styles/App.css";
+import "./App.css";
 
 
 function App() {
